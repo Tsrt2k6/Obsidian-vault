@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "9f834a39a0f2359a",
+    "type": "split",
+    "children": [
+      {
+        "id": "7fddf755fcce0f73",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c6ca0bae187a93b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dashboard.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "48ef0bfa9366e27f",
+    "type": "split",
+    "children": [
+      {
+        "id": "6662e6cc7fd47867",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f77b697434b2624",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8723103075b12479",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "087b9e9630123712",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "c108fca32c965571",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b897a1d3a0c5ce1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c5d013053e7327b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "06bdd011a046b2a8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          },
+          {
+            "id": "7717eacae4570a1f",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          },
+          {
+            "id": "c23215d143473771",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "29b540a2bcfb85a4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "1c6ca0bae187a93b",
+  "lastOpenFiles": [
+    "To-do.md",
+    "SC1005/L4.md",
+    "src/Pasted image 20250827124355.png",
+    "src/Pasted image 20250827122441.png",
+    "SC1005/L3.md",
+    "SC1003/Tutorial 1.md",
+    "MH1812/Tutorial 2.md",
+    "SC1004/Lecture 1.md",
+    "CC0003/Panel discussion planning.md",
+    "CC0003/Tutorial 1.md",
+    "CC0003/A2 Panel.pdf",
+    "A2 Panel 1.docx",
+    "A2 Panel.docx",
+    "CC0003/A2 Panel 1.docx",
+    "CC0003/A2 Panel.docx",
+    "CC0003/CC0003 - Ethics and Civi in a Multicultural World.md",
+    "SC1003/Lecture 1.md",
+    "CC0015/Tutorial 2.md",
+    "CC0015/CC0015 - Health and Wellbeing.md",
+    "SC1003/SC1003 - Intro to Computational Thinking and Programming.md",
+    "SC1004/SC1004 - Linear Algebra for Computing.md",
+    "SC1005/Lecture 1.md",
+    "src/Pasted image 20250823164755.png",
+    "src/Pasted image 20250823164727.png",
+    "SC1005/SC1005 - Digital Logic.md",
+    "SC1005/Lecture 0 (Self-reading).md",
+    "src/Pasted image 20250822044751.png",
+    "MH1812/MH1812 - Discrete Mathematics.md",
+    "Dashboard.md",
+    "MH1812/Tutorial 1.md",
+    "Untitled.base",
+    "Untitled 1.base",
+    "src/Pasted image 20250821100811.png",
+    "src/Pasted image 20250821100740.png",
+    "Untitled 3.base",
+    "Untitled 2.base",
+    "src/Pasted image 20250821100556.png",
+    "Schedules/CC0015 OBTL AY25-26 Sem 1 (Students).pdf",
+    "src/2025-08-18-005752_hyprshot.png",
+    "src/2025-08-16-102435_hyprshot.png",
+    "Planned Weekly Schedule SC1003 2025.pdf}Schedule.md"
+  ]
+}
